@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Chat UI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 min-h-screen flex items-center justify-center">
+
+    <div class="w-full max-w-2xl bg-white shadow-xl rounded-2xl p-6 space-y-6">
+
+        <!-- Input Section -->
+        <div class="flex gap-3">
+            <input 
+                type="text"
+                placeholder="Send a message to Chatbot"
+                class="flex-1 border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-green-500"
+            >
+            <button class="bg-green-600 hover:bg-green-700 text-white px-6 py-2 rounded-lg transition">
+                Send
+            </button>
+        </div>
+
+        <!-- Chat Messages -->
+        <div class="space-y-6">
+
+            <!-- User Message -->
+            <div class="flex justify-end items-start gap-3">
+                <div class="bg-gray-200 text-gray-800 px-4 py-2 rounded-xl rounded-tr-sm max-w-xs">
+                    hello chatbot
+                </div>
+                <div class="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center text-white">
+                    👤
+                </div>
+            </div>
+
+            <!-- Bot Message -->
+            <div class="flex items-start gap-3">
+                <div class="w-8 h-8 bg-green-500 rounded-full flex items-center justify-center text-white">
+                    🤖
+                </div>
+                <div class="bg-gray-200 text-gray-800 px-4 py-2 rounded-xl rounded-tl-sm max-w-xs">
+                    Hello! How can I help you?
+                </div>
+            </div>
+
+            <!-- User Message -->
+            <div class="flex justify-end items-start gap-3">
+                <div class="bg-gray-200 text-gray-800 px-4 py-2 rounded-xl rounded-tr-sm max-w-xs">
+                    can you get me todays date?
+                </div>
+                <div class="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center text-white">
+                    👤
+                </div>
+            </div>
+
+            <!-- Bot Message -->
+            <div class="flex items-start gap-3">
+                <div class="w-8 h-8 bg-green-500 rounded-full flex items-center justify-center text-white">
+                    🤖
+                </div>
+                <div class="bg-gray-200 text-gray-800 px-4 py-2 rounded-xl rounded-tl-sm max-w-xs">
+                    Today is September 27
+                </div>
+            </div>
+
+            <!-- User Message -->
+            <div class="flex justify-end items-start gap-3">
+                <div class="bg-gray-200 text-gray-800 px-4 py-2 rounded-xl rounded-tr-sm max-w-xs">
+                    how about flip a coin
+                </div>
+                <div class="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center text-white">
+                    👤
+                </div>
+            </div>
+
+            <!-- Bot Message -->
+            <div class="flex items-start gap-3">
+                <div class="w-8 h-8 bg-green-500 rounded-full flex items-center justify-center text-white">
+                    🤖
+                </div>
+                <div class="bg-gray-200 text-gray-800 px-4 py-2 rounded-xl rounded-tl-sm max-w-xs">
+                    Sure! You got heads
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
